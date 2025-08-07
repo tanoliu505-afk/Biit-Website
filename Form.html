@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BIIT Admission Form</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" />
+  <link rel="icon" href="Documents/318364117_559449962860302_7818586993689579218_n.jpg" type="image/x-icon" />
+</head>
+<body>
+  <div class="container py-4">
+  <form action="E:\xmapp\htdocs\biit\process_admission.php" method="post" enctype="multipart/form-data" id="admissionForm">
+        <div class="text-center mb-4">
+        <h1>PIR MEHR SHAH ARID AGRICULTURE UNIVERSITY, RAWALPINDI</h1>
+        <h2>BIIT</h2>
+        <h4>Application for Admission to Degree Programs</h4>
+        <img src="BIIT_logo.png" alt="University Logo" width="140" />
+      </div>
+
+      <div class="form-group">
+        <label>Form No.</label>
+        <input type="number" class="form-control" id="No" disabled />
+      </div>
+
+      <div class="form-group">
+        <label>Upload Your Photo</label>
+        <input type="file" class="form-control-file" name="fileToUpload" id="fileToUpload" />
+      </div>
+
+      <fieldset class="form-group">
+        <legend>Program Applied For</legend>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="program" id="checkbox1" value="BSCS (General Computing)" />
+          <label class="form-check-label" for="checkbox1">BSCS (General Computing)</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="program" id="checkbox2" value="BSCS (Artificial Intelligence)" />
+          <label class="form-check-label" for="checkbox2">BSCS (Artificial Intelligence)</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="program" id="checkbox3" value="BSSE" />
+          <label class="form-check-label" for="checkbox3">BSSE (Software Engineering)</label>
+        </div>
+      </fieldset>
+
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label>Full Name *</label>
+          <input type="text" class="form-control" name="name" placeholder="Enter Name" required pattern="[A-Za-z\s]{3,}" title="Please enter a valid name (letters only, min 3 characters)">
+        </div>
+        <div class="form-group col-md-6">
+          <label>Father's Name *</label>
+          <input type="text" class="form-control" name="father_name" placeholder="Zahoor Ahmed" required />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label>Applicant Contact # *</label>
+         <input type="tel" class="form-control" name="contact" required pattern="(\+92|0)[0-9]{10}" title="Please enter a valid Pakistani phone number">
+       </div>
+        <div class="form-group col-md-6">
+          <label>Email</label>
+         <input type="email" class="form-control" name="email" placeholder="example@email.com" pattern="[^\s@]+@[^\s@]+\.[^\s@]+" title="Please enter a valid email address">        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label>CNIC # *</label>
+          <input type="text" class="form-control" name="cnic" required pattern="\d{5}-\d{7}-\d{1}" title="Please enter CNIC in correct format (xxxxx-xxxxxxx-x)">
+          </div>
+        <div class="form-group col-md-6">
+          <label>Date of Birth *</label>
+          <input type="date" class="form-control" name="dob" required />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label>Gender</label>
+          <select class="form-control" name="gender">
+            <option value="">---Select Gender---</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select>
+        </div>
+        <div class="form-group col-md-6">
+          <label>Marital Status</label>
+          <select class="form-control" name="marital_status">
+            <option value="">---Select Marital Status---</option>
+            <option>Single</option>
+            <option>Married</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>PMAS-AAUR Registration No (If Enrolled Previously)</label>
+        <input type="text" class="form-control" name="registration_no" />
+      </div>
+
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label>Religion</label>
+          <select class="form-control" name="religion">
+            <option value="">---Select Religion---</option>
+            <option>Islam</option>
+            <option>Christian</option>
+            <option>Others</option>
+          </select>
+        </div>
+        <div class="form-group col-md-6">
+          <label>Nationality</label>
+          <input type="text" class="form-control" name="nationality" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label>Father's Occupation</label>
+          <input type="text" class="form-control" name="father_occupation" />
+        </div>
+        <div class="form-group col-md-6">
+          <label>Annual Income</label>
+          <input type="number" class="form-control" name="income" />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label>Guardian Name</label>
+          <input type="text" class="form-control" name="guardian_name" />
+        </div>
+        <div class="form-group col-md-6">
+          <label>Relation with Guardian</label>
+          <input type="text" class="form-control" name="guardian_relation" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Postal Address</label>
+        <textarea class="form-control" name="postal_address" rows="3"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Permanent Address</label>
+        <textarea class="form-control" name="permanent_address" rows="3"></textarea>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group col-md-6">
+          <label>Father Contact #</label>
+          <input type="number" class="form-control" name="father_contact" />
+        </div>
+        <div class="form-group col-md-6">
+          <label>Guardian Contact #</label>
+          <input type="number" class="form-control" name="guardian_contact" />
+        </div>
+      </div>
+
+      <hr />
+      <h4>Academic Record</h4>
+      <h5>Matriculation or Equivalent</h5>
+      <div class="form-group">
+        <label>Board Name</label>
+        <input type="text" class="form-control" name="matric_board" />
+      </div>
+      <div class="form-row">
+        <div class="form-group col-md-4">
+          <label>Marks Obtained / Out Of</label>
+          <input type="text" class="form-control" name="matric_marks" />
+        </div>
+        <div class="form-group col-md-4">
+          <label>Grade/Division</label>
+          <input type="text" class="form-control" name="matric_grade" />
+        </div>
+        <div class="form-group col-md-4">
+          <label>Percentage</label>
+          <input type="number" class="form-control" name="matric_percentage" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Upload Matriculation Certificate</label>
+        <input type="file" class="form-control-file" name="matric_certificate" />
+      </div>
+
+      <h5>Intermediate or Equivalent</h5>
+      <div class="form-group">
+        <label>Major Subjects</label>
+        <input type="text" class="form-control" name="inter_subjects" />
+      </div>
+      <div class="form-group">
+        <label>Board Name</label>
+        <input type="text" class="form-control" name="inter_board" />
+      </div>
+      <div class="form-row">
+        <div class="form-group col-md-4">
+          <label>Roll No</label>
+          <input type="number" class="form-control" name="inter_rollno" />
+        </div>
+        <div class="form-group col-md-4">
+          <label>Registration No</label>
+          <input type="number" class="form-control" name="inter_reg" />
+        </div>
+        <div class="form-group col-md-4">
+          <label>Year</label>
+          <input type="number" class="form-control" name="inter_year" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group col-md-4">
+          <label>Marks Obtained / Out Of</label>
+          <input type="text" class="form-control" name="inter_marks" />
+        </div>
+        <div class="form-group col-md-4">
+          <label>Grade/Division</label>
+          <input type="text" class="form-control" name="inter_grade" />
+        </div>
+        <div class="form-group col-md-4">
+          <label>Percentage</label>
+          <input type="number" class="form-control" name="inter_percentage" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Upload Intermediate Certificate</label>
+        <input type="file" class="form-control-file" name="inter_certificate" />
+      </div>
+
+      <div class="text-center mt-4">
+        <input type="submit" class="btn btn-primary" value="Submit Application" />
+      </div>
+    </form>
+  </div>
+  <link rel="stylesheet" href="script.js">
+</body>
+</html>

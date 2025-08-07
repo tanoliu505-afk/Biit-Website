@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Barani Institute of Information and Technology</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+ 
+  <link href="BIIT_logo.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <style>
+      .admission-form .nav-tabs {
+        border-bottom: none;
+      }
+      
+      .admission-form .nav-link {
+        color: #2c4964;
+        padding: 12px 15px;
+        margin-bottom: 10px;
+        border-radius: 5px;
+        border: none;
+        font-weight: 600;
+        transition: all 0.3s;
+      }
+      
+      .admission-form .nav-link:hover {
+        background: #f0f4fa;
+      }
+      
+      .admission-form .nav-link.active {
+        background: #059652;
+        color: white;
+      }
+      
+      .admission-form .details h3 {
+        color: #2c4964;
+        margin-bottom: 20px;
+      }
+      
+      .admission-form .fst-italic {
+        color: #6c757d;
+        margin-bottom: 20px;
+      }
+      
+      .admission-form ol, 
+      .admission-form ul {
+        padding-left: 20px;
+      }
+      
+      .admission-form li {
+        margin-bottom: 10px;
+      }
+      
+      .btn-download-pdf {
+        display: inline-block;
+        background: #059652;
+        color: white;
+        padding: 12px 25px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: 600;
+        margin-top: 20px;
+        transition: all 0.3s;
+      }
+      
+      .btn-download-pdf:hover {
+        background: white;
+        transform: translateY(-2px);
+      }
+      
+      .dates-timeline {
+        border-left: 3px solid #059652;
+        padding-left: 20px;
+        margin: 20px 0;
+      }
+      
+      .date-item {
+        margin-bottom: 20px;
+        position: relative;
+      }
+      
+      .date-item h5 {
+        color: #2c4964;
+        margin-bottom: 5px;
+      }
+      
+      .date-item p {
+        color: #6c757d;
+      }
+      
+      .date-item:before {
+        content: "";
+        position: absolute;
+        left: -26px;
+        top: 5px;
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background: #059652;
+        border: 3px solid white;
+      }
+    </style>
+</head>
+
+<body class="course-details-page">
+
+   <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+       
+        <img src="https://biit.edu.pk/assets/img/about/Colored%20Logo.png" alt="BIIT Logo" style="height: 50px; width: auto; margin-right: 10px;">
+       
+    
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li class="nav-item"><a class="nav-link " href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link " href="about.html" >About Us</a></li>
+            <li class="nav-item"><a class="nav-link active" href="course-details.html">Admissions</a></li>
+            <li class="nav-item"><a class="nav-link " href="courses.html">Programs</a></li>
+            <li class="nav-item"><a class="nav-link " href="contact.html">Contact Us</a></li>
+          
+          
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted" href="Form.html" target="_blank">Apply Now</a>
+
+    </div>
+  </header>
+  <main class="main">
+
+    <!-- Page Title -->
+   <div class="page-title" data-aos="fade">
+      <div class="heading">
+        <div class="container">
+          <div class="row d-flex justify-content-center text-center">
+            <div class="col-lg-8">
+              <h1>Embark on Your Academic Journey</h1>
+              <p class="mb-0">Explore the Admissions Process at BIIT and take the first step towards your future in technology</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Admissions</li>
+          </ol>
+        </div>
+      </nav>
+    </div><!-- End Page Title -->
+
+    <!-- Admissions Section -->
+    <section id="admissions" class="admissions section">
+
+      <div class="container" data-aos="fade-up">
+
+        <div class="row">
+          <div class="col-lg-8">
+            <img src="V2.jpg" class="img-fluid" alt="BIIT Admissions Process">
+            <h3>Admission Form & Process</h3>
+            <p>
+              Begin your journey at Barani Institute of Information Technology by completing our straightforward admission process. 
+              We've designed our procedures to be transparent and accessible to all qualified candidates.
+            </p>
+            
+            <div class="admission-details">
+              <h4>Key Admission Information</h4>
+              <ul>
+                <li><strong>Eligibility Criteria:</strong> Minimum 50% marks in Intermediate/A-Levels or equivalent</li>
+                <li><strong>Fee Structure:</strong> Competitive tuition fees with flexible payment options</li>
+                <li><strong>Migration/Transfer:</strong> Accommodations available for transfer students</li>
+                <li><strong>Financial Aid:</strong> Multiple scholarship opportunities available</li>
+                <li><strong>International Students:</strong> Special provisions for foreign applicants</li>
+                <li><strong>Policies:</strong> Clear rules and regulations for all students</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-4">
+
+            <div class="admission-info">
+              <h3>Quick Links</h3>
+              <div class="info-item">
+                <h5>Admission Portal</h5>
+                <p><a href="https://biitech.pt/index" target="_blank">Apply Online Now</a></p>
+              </div>
+
+              <div class="info-item">
+                <h5>Contact Admissions</h5>
+                <p>admissions@bilt.edu.pk</p>
+                <p>(+92) 336-0572652</p>
+              </div>
+
+              <div class="info-item">
+                <h5>Office Hours</h5>
+                <p>Monday - Friday: 9:00 am - 5:00 pm</p>
+                <p>Saturday: 10:00 am - 2:00 pm</p>
+              </div>
+
+              <div class="info-item">
+                <h5>Campus Tours</h5>
+                <p>Available by appointment</p>
+              </div>
+              
+              <div class="apply-now">
+                <a href="Form.html" class="btn-apply" target="_blank">Begin Your Application</a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <!-- Tabs Section -->
+    <section id="admission-form" class="admission-form section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-3">
+            <ul class="nav nav-tabs flex-column">
+              <li class="nav-item">
+                <a class="nav-link active show" data-bs-toggle="tab" href="#admission-process">Admission Process</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#eligibility">Eligibility Criteria</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#fee-structure">Fee Structure</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#scholarships">Scholarships</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#important-dates">Important Dates</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-9 mt-4 mt-lg-0">
+            <div class="tab-content">
+              <div class="tab-pane active show" id="admission-process">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Admission Form</h3>
+                    <p class="fst-italic">Begin your academic journey at BIIT by completing our admission process</p>
+                    <p>Our admission process is designed to be straightforward and transparent. Follow these steps to apply:</p>
+                    <ol>
+                      <li>Download the admission form PDF</li>
+                      <li>Complete all required information</li>
+                      <li>Submit the form with required documents</li>
+                      <li>Pay the application fee</li>
+                      <li>Check the merit list for your status</li>
+                    </ol>
+                    <div class="download-section">
+                      <a href="Admission Form.pdf" class="btn-download-pdf">Download Admission Form PDF</a>
+                    </div>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                         </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="eligibility">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Eligibility Criteria</h3>
+                    <p class="fst-italic">Requirements for admission to our programs</p>
+                    <p>To be eligible for admission to BIIT, applicants must meet the following criteria:</p>
+                    <ul>
+                      <li>Minimum 50% marks in Intermediate/A-Levels or equivalent</li>
+                      <li>Completed application form with all required documents</li>
+                      <li>Passed entry test (if applicable for the program)</li>
+                      <li>Meet any additional program-specific requirements</li>
+                    </ul>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                      </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="fee-structure">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Fee Structure</h3>
+                    <p class="fst-italic">Transparent and competitive fee structure</p>
+                    <p>Our fee structure is designed to be affordable while maintaining the highest educational standards:</p>
+                    <ul>
+                      <li><strong>Application Fee:</strong> Rs. 1,000 (non-refundable)</li>
+                      <li><strong>Admission Fee:</strong> Rs. 10,000 (one-time)</li>
+                      <li><strong>Tuition Fee:</strong> Rs. 25,000 per semester</li>
+                      <li><strong>Other Charges:</strong> Rs. 5,000 per semester (library, lab, etc.)</li>
+                    </ul>
+                    <p>Flexible payment plans and installment options available.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                         </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="scholarships">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Scholarships</h3>
+                    <p class="fst-italic">Financial support for deserving students</p>
+                    <p>We offer several scholarship opportunities to support our students:</p>
+                    <ul>
+                      <li><strong>Merit Scholarship:</strong> For students with 80%+ marks</li>
+                      <li><strong>Need-Based Scholarship:</strong> For financially constrained students</li>
+                      <li><strong>Sports Scholarship:</strong> For outstanding athletes</li>
+                      <li><strong>Special Talent Scholarship:</strong> For exceptional skills</li>
+                    </ul>
+                    <p>Applications for scholarships must be submitted along with admission form.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="important-dates">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Important Dates</h3>
+                    <p class="fst-italic">Key deadlines for the admission process</p>
+                    <div class="dates-timeline">
+                      <div class="date-item">
+                        <h5>Last Date to Apply</h5>
+                        <p>26th August, 2025</p>
+                      </div>
+                      <div class="date-item">
+                        <h5>Merit List and Fee Submission</h5>
+                        <p>27th August, 2025</p>
+                      </div>
+                      <div class="date-item">
+                        <h5>Commencement of Classes</h5>
+                        <p>1st September, 2025</p>
+                      </div>
+                    </div>
+                    <p>Late submissions may be considered if seats are available.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                     </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Admission Form Section -->
+  </main>
+
+  <footer id="footer" class="footer position-relative light-background">
+
+  <div class="container footer-top">
+    <div class="row gy-4">
+
+      <!-- Left Column: Logo and Social Media -->
+      <div class="col-lg-4 col-md-6 footer-about text-center">
+        <img src="https://biit.edu.pk/assets/img/about/Colored%20Logo.png" alt="BIIT Logo" style="width: 100px;">
+        <div class="social-links d-flex justify-content-center mt-4">
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Middle Column: Useful Links -->
+      <div class="col-lg-4 col-md-3 footer-links">
+        <h4>All Links</h4>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="course-details.html">Admissions</a></li>
+          <li><a href="courses.html">Academic Programs</a></li>
+          <li><a href="contact.html">Contact us</a></li>
+        </ul>
+      </div>
+
+      <!-- Right Column: Contact Info -->
+      <div class="col-lg-4 col-md-3 footer-contact">
+        <h4>Contact Info</h4>
+        <p>106-A/1 Murree Rd, Block A Satellite Town</p>
+        <p>Rawalpindi, Pakistan</p>
+        <p class="mt-3"><strong>Phone:</strong> <span>(+92) 336-0572652</span></p>
+        <p><strong>Email:</strong> <span>admissions@biit.edu.pk</span></p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container text-center mt-4">
+    <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="WhatsApp" style="width: 50px; position: fixed; bottom: 20px; right: 20px;"></a>
+  </div>
+
+</footer>
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
